@@ -1,0 +1,19 @@
+site,transect_num,species,n_seen
+A,1,Canary rockfish,0
+A,2,Bocaccio rockfish,0
+A,3,Black rockfish,6
+A,1,Canary rockfish,3
+A,2,Bocaccio rockfish,2
+A,3,Black rockfish,4
+A,1,Canary rockfish,6
+A,2,Bocaccio rockfish,1
+A,3,Black rockfish,3
+B,1,Canary rockfish,2
+B,2,Bocaccio rockfish,5
+B,3,Black rockfish,6
+B,1,Canary rockfish,2
+B,2,Bocaccio rockfish,1
+B,3,Black rockfish,3
+B,1,Canary rockfish,3
+B,2,Bocaccio rockfish,3
+B,3,Black rockfish,2
